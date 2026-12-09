@@ -14,4 +14,7 @@ The folder name must match the `name` field in `SKILL.md`.
 ## Notes
 
 - `humanizar-textos` extends the pattern list with ideas from [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) (MIT). The text is rewritten in Spanish, not copied.
-- The repo is private because the skill mentions the owner's business.
+
+## License
+
+[MIT](LICENSE)
